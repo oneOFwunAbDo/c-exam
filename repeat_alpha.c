@@ -11,7 +11,7 @@ int main(int ac, char **av)
         {
             c = av[1][i];
             if (c >= 'a' && c <= 'z')
-                count = c - 'a' + 1;
+                count = c - 'a' + 1; //index of our letter
             else if (c >= 'A' && c <= 'Z')
                 count = c - 'A' + 1;
             else
